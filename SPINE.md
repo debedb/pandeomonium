@@ -31,6 +31,7 @@ WP links: `https://pandeomonium.debedb.com/?p=<WP>`.
 | **Closing Time** (Levene at the Cherry Orchard, 1981 BBC likenesses: Dench, Paterson, Walter; Williamson interrupts; the 321 owl and Asya watch; then blindfolded Caine (Carradine) kicks Dhar Mann while the blind readers see it coming; the Glengarry bar) | The Appointment (456), The Transaction (462), Sokath, his eyes uncovered (468), Weak Leads (474), Narrative Economy (478) | #48 |
 | **The Cranes** (Frasier and Niles at the Glengarry bar, Jung, the 321 owls; then Ilchenko and Kartsev's crane report) | Here come the Cranes. They're American Cranes, made in America (482), The towel of Babel (486), Which One? (494) | #52 |
 | **The Mutiny** (Vera, Wilson behind the fence, Behemoth with the W.A.S.T.E. cylinder, Maris and Niles; Pirandello's writers' room; exits as entrances; the Player at the stage door, Rosencrantz and Guildenstern begging) | Behind the Cedar Fence (498), Six Characters in the Writers' Room (502), Every Exit Is an Entrance (506) | #52 |
+| **The Show Must Go On** (Rosencrantz and Guildenstern begging in the snow, the mercury falling with the cats watching; Gilliam's blankets; Freddie at Wembley as the mercury rising) | The Show Must Go On (517) | #63 |
 
 ## Next
 
