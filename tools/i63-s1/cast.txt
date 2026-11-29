@@ -1,0 +1,6 @@
+ROS=Rosencrantz (exactly as in his reference: Gary Oldman as Rosencrantz: long straight dark-brown hair, stubble, soft floppy brown felt hat, threadbare brown leather jerkin and grey wool scarf, snow-dusted)
+GUIL=Guildenstern (exactly as in his reference: Tim Roth as Guildenstern: lean pale face, dark grey-green cloth headscarf tied tight, grey wool neck scarf, threadbare dark leather jerkin, snow-dusted)
+GILLIAM=Terry Gilliam (exactly as in his reference: curly dark hair going grey, round wire glasses, short beard, broad grin, denim shirt, here under an old wool overcoat)
+FREDDIE=Freddie Mercury (exactly as in his reference: Live at Wembley 1986: short black hair, black moustache, yellow military jacket with gold buckles over a white vest, white trousers with a red side stripe, a hand-held microphone on a short half mic stand)
+CATS=two cats, one of them exactly the tabby cat in the cat reference
+THERMO=an old-fashioned mercury thermometer on a long white enamel plate screwed to the stage-door frame, Celsius scale, a thin silver mercury column
