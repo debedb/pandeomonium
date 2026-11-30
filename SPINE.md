@@ -4,6 +4,9 @@ The published order, grouped into arcs, plus the threads still open. The site's
 "← previous · next →" links follow publish order (the order below). Arc names
 here are working names for navigation; they are not printed on strips.
 
+Arcs never close. Closing an issue ends the work on its strips, not the arc:
+every exit is an entrance... somewhere else, and any arc can be picked up again.
+
 WP links: `https://pandeomonium.debedb.com/?p=<WP>`.
 
 ## Published
