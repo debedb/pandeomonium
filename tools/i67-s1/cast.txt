@@ -1,0 +1,8 @@
+VERA=Vera Peterson (exactly as the woman in the camel coat in the group reference: late forties, auburn bob, tailored camel wool coat, brown scarf, leather shoulder bag)
+NORM=Norm Peterson (exactly as the heavyset man in the tweed coat in the group reference: George Wendt as Norm: round friendly face, dark curly hair, brown tweed overcoat, loosened tie)
+MARIS=Maris Crane (exactly as the woman in yellow in the group reference: razor-thin, severe dark bob, thin wire reading glasses, black leather gloves, yellow tracksuit with black side stripes)
+NILES=Niles Crane (exactly as the slim man in the grey suit in the group reference: David Hyde Pierce: thinning sandy hair, dark grey suit, burgundy tie, a furled umbrella)
+PLAYER=the Player (exactly as the bearded man at the door in the group reference: Richard Dreyfuss as the Player: battered wide-brimmed felt hat, long grey hair, short white beard, green brocade coat, long scarf)
+GILLIAM=Terry Gilliam (exactly as in his reference: the same face, hair and glasses)
+OWL=the eagle-owl (exactly as in the owl reference: large Eurasian eagle-owl with ear tufts and orange eyes)
+CAT=the cat (exactly the Siamese cat in the cat reference)
