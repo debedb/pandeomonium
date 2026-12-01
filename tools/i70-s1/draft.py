@@ -1,9 +1,9 @@
-"""#70 strip 1: upload the strip and create (or, after a re-render, update) a DRAFT post after "Outside the Town of Malbork" (521). Publishing and the next link happen on approval. Resumable via state.json."""
+"""#70 strip 1: upload the strip and create (or, after a re-render, update) a DRAFT post after "Документы" (536). Publishing and the next link happen on approval. Resumable via state.json."""
 import html, json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pandeomonium"))
 import urllib.parse, urllib.request, subprocess
 
-SITE, HOME, PREV = 258340798, "https://pandeomonium.debedb.com", 521
+SITE, HOME, PREV = 258340798, "https://pandeomonium.debedb.com", 536
 TITLE = "The Crying of Lot 48"
 FILE = os.path.expanduser("~/g/git.debedb/pandeomonium-renders/lot48/s1/s70-1.png")
 ALT = 'Five panels. In a plain 1964 auction room, the auctioneer spreads his arms beside an easel card reading 48; Oedipa Maas, in a mustard dress and white cardigan, waits with a catalogue in her lap, while Lopakhin grips paddle 217 and a bearded merchant holds paddle 156. Over her shoulder the catalogue reads "48. A cherry orchard, with house." and "49. Postage stamps.", with a muted post horn drawn beside lot 49. The auctioneer: "Lot forty-eight..." All three face the auctioneer as Lopakhin half rises, thrusting his paddle higher than the merchant\'s. The gavel comes down and the auctioneer points it silently at Lopakhin, who stands frozen with his paddle raised; Oedipa looks at the two bidders. Later Lopakhin\'s chair is empty, paddle 217 left on the seat; the card now reads 49, the auctioneer clears his throat, and Oedipa sits waiting.'
@@ -40,7 +40,7 @@ if "media" not in st or st.get("mtime") != os.path.getmtime(FILE):
 m = st["media"]
 content = (f'<!-- wp:image {{"id":{m["id"]},"sizeSlug":"full","linkDestination":"media","align":"wide"}} -->\n'
            f'<figure class="wp-block-image alignwide size-full"><a href="{m["url"]}"><img src="{m["url"]}" alt="{html.escape(ALT)}" class="wp-image-{m["id"]}" /></a></figure>\n'
-           f'<!-- /wp:image -->\n\n<!-- wp:paragraph -->\n<p><a href="{HOME}/?p={PREV}">← Outside the Town of Malbork</a></p>\n<!-- /wp:paragraph -->')
+           f'<!-- /wp:image -->\n\n<!-- wp:paragraph -->\n<p><a href="{HOME}/?p={PREV}">← Документы</a></p>\n<!-- /wp:paragraph -->')
 if not st.get("done"):
     r = call("/posts/new", {"title": TITLE, "status": "draft", "tags": "comics", "content": content, "featured_image": m["id"]})
     assert r["status"] == "draft", r["status"]

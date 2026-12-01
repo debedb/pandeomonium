@@ -6,9 +6,9 @@ from balloon212 import balloon
 os.chdir(os.path.expanduser("~/g/git.debedb/pandeomonium-renders/lot48/s1"))
 G, W = 6, 1536
 W2 = (W - 3 * G) // 2; H = round(W2 * 1024 / 1536)
-W3 = W - 2 * G; H5 = 680
+W3 = W - 2 * G; H5 = 740
 INK = (20, 20, 20)
-Y = {"c5.png": 0.42}  # vertical crop position for the band
+Y = {"c5.png": 0.4}  # vertical crop position for the band
 # (cx, cy, lines, tail, size) per panel, in panel coordinates; set after looking at the renders
 TEXT = {"c3.png": [(165, 24, ["Lot forty-eight..."], (100, 62), 17)]}
 

@@ -1,6 +1,6 @@
-"""#70 strip 1: on approval, publish the draft and append the next link to the nav paragraph of "Outside the Town of Malbork" (521). Reads both posts live."""
+"""#70 strip 1: on approval, publish the draft and append the next link to the nav paragraph of "Документы" (536). Reads both posts live."""
 import html, json, os, subprocess, urllib.parse, urllib.request
-SITE, HOME, PREV = 258340798, "https://pandeomonium.debedb.com", 521
+SITE, HOME, PREV = 258340798, "https://pandeomonium.debedb.com", 536
 SP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pandeomonium", "state.json")
 TOK = os.environ.get("WPCOM_TOKEN") or subprocess.run(["security", "find-generic-password", "-s", "wpcom_token", "-w"],
                                                       capture_output=True, text=True, check=True).stdout.strip()
@@ -19,7 +19,7 @@ if post["status"] != "publish":
     print("published", st["id"], post["title"], r["URL"])
 live = call(f"/posts/{PREV}?context=edit")["content"]
 if f"?p={st['id']}" not in live:
-    anchor = f'<a href="{HOME}/?p=517">'
+    anchor = f'<a href="{HOME}/?p=529">'
     i = live.index(anchor); j = live.index("</a></p>", i) + len("</a>")
     new = live[:j] + f' · <a href="{HOME}/?p={st["id"]}">{html.escape(post["title"])} →</a>' + live[j:]
     assert call(f"/posts/{PREV}", {"content": new})["status"] == "publish"
