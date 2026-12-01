@@ -1,0 +1,8 @@
+ORANGE=Mr. Orange (exactly as in the Orange references: young and lean, narrow face, side-swept sandy-blond hair, a worn black leather jacket over a dark shirt, a dark shoulder bag)
+CLIFF=Cliff Clavin (exactly as in the Cliff reference: moustache, short brown hair, navy US Mail jacket with eagle patch, light blue shirt, navy trousers)
+NEWMAN=Newman (exactly as in the Newman reference: heavyset, dark curly hair, gold-rimmed glasses, navy US Mail jacket with eagle patches, light blue shirt)
+PECHKIN=Pechkin (exactly as in the Pechkin reference: thin, long face, big brown moustache, brown checked cap with ear flaps, long belted mustard-yellow overcoat, brown leather mailbag on a strap)
+MALONE=Karl Malone (exactly as in the Malone reference: very tall, powerfully muscular, short hair, moustache; white Utah Jazz jersey number 32, white shorts with purple and gold trim, white wristband, a convention lanyard with a badge)
+SHARIK=Sharik (exactly the dog in the Sharik reference: scruffy medium-sized brown, white and tan mongrel with long floppy ears, brown leather collar with a round brass tag)
+OEDIPA=Oedipa Maas (exactly as in the Oedipa reference: about twenty-eight, shoulder-length light-brown hair in an early-sixties flip, pearl stud earrings, sleeveless mustard-yellow shift dress, thin white cardigan over her shoulders)
+PARCEL=the parcel (a small brown-paper parcel tied with string)
