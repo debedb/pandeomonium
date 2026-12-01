@@ -36,7 +36,7 @@ WP links: `https://pandeomonium.debedb.com/?p=<WP>`.
 | **The Mutiny** (Vera, Wilson behind the fence, Behemoth with the W.A.S.T.E. cylinder, Maris and Niles; Pirandello's writers' room; exits as entrances; the Player at the stage door, Rosencrantz and Guildenstern begging) | Behind the Cedar Fence (498), Six Characters in the Writers' Room (502), Every Exit Is an Entrance (506) | #52 |
 | **The Show Must Go On** (Rosencrantz and Guildenstern begging in the snow, the mercury falling with the cats watching; Gilliam's blankets; Freddie at Wembley as the mercury rising) | The Show Must Go On (517) | #63 |
 | **If on a Winter's Night** (Vera, Norm, Maris and Niles on the night train through a snowbound Bologoye; the Player as conductor; Malbork, the slope, the rail junction and the empty grave; the owl's envelope in Gilliam's cut-out postbox) | Outside the Town of Malbork (521) | #67 |
-| **Proof of Delivery** (Tom's: George, Kramer and the author, "Worlds are colliding!"; Orange rehearses the commode story for Holdaway; Sloan's "WHERE THE HELL IS MALONE?"; the Javits postal convention; the Grand Central men's room: Cliff, Newman, Pechkin, Malone in #32, Шарик) | Proof of Delivery (529) | #70 |
+| **Proof of Delivery** (Tom's: George, Kramer and the author, "Worlds are colliding!"; Orange rehearses the commode story for Holdaway; Sloan's "WHERE THE HELL IS MALONE?"; the Javits postal convention; the Grand Central men's room: Cliff, Newman, Pechkin, Malone in #32, Шарик; the stamped tag; Oedipa Maas on the concourse) | Proof of Delivery (529), Документы (536) | #70 |
 
 ## Next
 
