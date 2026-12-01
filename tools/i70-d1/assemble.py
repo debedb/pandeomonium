@@ -10,10 +10,10 @@ W2 = (W - 3 * G) // 2; H = round(W2 * 1024 / 1536)
 W3 = W - 2 * G; H5 = 900
 INK = (20, 20, 20)
 # (cx, cy, lines, tail, size) per panel, in panel coordinates; set after looking at the renders
-TEXT = {"c2.png": [(330, 52, ["Do you know what you're about to see?"], (440, 190), 17),
-                  (945, 268, ["Worlds are colliding!"], (900, 330), 17)],
+TEXT = {"c2.png": [(245, 58, ["Do you know what you're about to see?"], (380, 285), 17),
+                  (905, 92, ["Worlds are colliding!"], (845, 255), 17)],
         "c3.png": [(300, 40, ["WHERE THE HELL IS MALONE?"], (232, 104), 18)]}
-CAPTION = {"c5.png": (560, "Four mailmen. One dog. One door.")}
+CAPTION = {"c5.png": (20, "Four mailmen. One dog. One door.")}
 Y = {"c5.png": 0.04}
 
 

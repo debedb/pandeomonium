@@ -4,10 +4,10 @@ G=$(cd ~/g/git.debedb/pandeomonium/tools/pandeomonium && pwd)/gen212.py; P=$(cd 
 mkdir -p ~/g/git.debedb/pandeomonium-renders/delivery/d1; cd ~/g/git.debedb/pandeomonium-renders/delivery/d1; R=../refs
 refs(){ case $1 in
   1) echo $R/toms.png;;
-  2) echo $R/george.png $R/c-kramer.png $R/author.png $R/orange.png $R/holdaway.png;;
+  2) echo $R/george.png $R/c-kramer.png $R/author.png $R/orange-leather.png $R/holdaway.png;;
   3) echo $R/sloan.png;;
   4) echo $R/javits.png;;
-  5) echo $R/bathroom.png $R/orange.png $R/c-cliff.png $R/c-newman.png $R/pechkin-sharik.png $R/malone.png;;
+  5) echo $R/bathroom.png $R/orange-leather.png $R/c-cliff.png $R/c-newman.png $R/pechkin-sharik.png $R/malone.png;;
 esac; }
 size(){ case $1 in 1) echo 1024x1536;; *) echo 1536x1024;; esac; }
 for i in ${@:-1 2 3 4 5}; do
