@@ -1,9 +1,9 @@
-"""#74 strip 3 (the dice): upload the strip and create (or, after a re-render, update) a DRAFT post after "Опять куда-то конница летит" (545), with a "Previously on" link to "Everybody comes to Rick's" (170). Publishing and the next link happen on approval. Resumable via state.json."""
+"""#74 strip 3 (the dice): upload the strip and create (or, after a re-render, update) a DRAFT post after "Как молоды мы были" (556), with a "Previously on" link to "Everybody comes to Rick's" (170). Publishing and the next link happen on approval. Resumable via state.json."""
 import html, json, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pandeomonium"))
 import urllib.parse, urllib.request, subprocess
 
-SITE, HOME, PREV = 258340798, "https://pandeomonium.debedb.com", 545
+SITE, HOME, PREV = 258340798, "https://pandeomonium.debedb.com", 556
 TITLE = "I'd rather slam my fingers in a door (again and again and again and again and again)"
 FILE = os.path.expanduser("~/g/git.debedb/pandeomonium-renders/calendars/s3/s74-3.png")
 ALT = 'Three panels by candlelight. At the corner of a table Albert Einstein raises a finger at God, an old man with a long grey beard in a rose tunic: "I think you don\'t..." God grins and shakes his closed fist by his ear: "Gee, ya think..." The view pulls back to a round table of miniatures and dice, a game of Dungeons and Dragons: Rabbi Joshua runs it from behind a screen painted with a gazebo, an arrow stuck in it; around the table sit Chamillionaire, Leonard Cohen, Einstein, God with his hand still open, Stephen Hawking, grinning, and Eric Clapton. A twenty-sided die spins in the middle of the table.'
@@ -40,7 +40,7 @@ if "media" not in st or st.get("mtime") != os.path.getmtime(FILE):
 m = st["media"]
 content = (f'<!-- wp:image {{"id":{m["id"]},"sizeSlug":"full","linkDestination":"media","align":"wide"}} -->\n'
            f'<figure class="wp-block-image alignwide size-full"><a href="{m["url"]}"><img src="{m["url"]}" alt="{html.escape(ALT)}" class="wp-image-{m["id"]}" /></a></figure>\n'
-           f'<!-- /wp:image -->\n\n<!-- wp:paragraph -->\n<p><em>Previously on</em> <a href="{HOME}/?p=170">Everybody comes to Rick’s</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href="{HOME}/?p={PREV}">← Опять куда-то конница летит</a></p>\n<!-- /wp:paragraph -->')
+           f'<!-- /wp:image -->\n\n<!-- wp:paragraph -->\n<p><em>Previously on</em> <a href="{HOME}/?p=170">Everybody comes to Rick’s</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href="{HOME}/?p={PREV}">← Как молоды мы были</a></p>\n<!-- /wp:paragraph -->')
 if not st.get("done"):
     r = call("/posts/new", {"title": TITLE, "status": "draft", "tags": "comics", "content": content, "featured_image": m["id"]})
     assert r["status"] == "draft", r["status"]
