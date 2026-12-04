@@ -38,6 +38,7 @@ WP links: `https://pandeomonium.debedb.com/?p=<WP>`.
 | **If on a Winter's Night** (Vera, Norm, Maris and Niles on the night train through a snowbound Bologoye; the Player as conductor; Malbork, the slope, the rail junction and the empty grave; the owl's envelope in Gilliam's cut-out postbox) | Outside the Town of Malbork (521) | #67 |
 | **Proof of Delivery** (Tom's: George, Kramer and the author, "Worlds are colliding!"; Orange rehearses the commode story for Holdaway; Sloan's "WHERE THE HELL IS MALONE?"; the Javits postal convention; the Grand Central men's room: Cliff, Newman, Pechkin, Malone in #32, Шарик; the stamped tag; Oedipa Maas on the concourse) | Proof of Delivery (529), Документы (536) | #70 |
 | **The Crying of Lot 48** (Passerine's auction: Lopakhin outbids Deriganov for the cherry orchard while Oedipa waits for lot 49, a muted post horn pencilled in her catalogue; lot 49 is never cried) | The Crying of Lot 48 (525) | #70 |
+| **Calendars** (Shufutinsky's dream: «Третье сентября» hijacked by Kapuro and Kondina in Sparrow Oratorium soprano, Kuryokhin and Zappa at the curtain; the cold sweat) | Опять куда-то конница летит (545) | #74 |
 
 ## Next
 
