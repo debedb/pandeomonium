@@ -4,7 +4,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import urllib.parse, urllib.request, subprocess
 
 SITE, HOME, PREV = 258340798, "https://pandeomonium.debedb.com", 525
-TITLE = "Untitled"
+TITLE = "Опять куда-то конница летит"
 FILE = os.path.expanduser("~/g/git.debedb/pandeomonium-renders/calendars/s1/s74-1.png")
 ALT = 'Six panels. Mikhail Shufutinsky, in striped pajamas, lies fast asleep in bed, the lamp off; a tear-off calendar hangs on the wall. On a stage with red velvet curtains he sings in earnest: «Я календарь переверну...» Marina Kapuro and Olga Kondina sweep in at the microphone, singing wordless notes, sparrows fluttering around them; he stops mid-phrase. The two sing in soprano: «...и снова третье сентября-а-а-а...» Seen from the audience, the two hold the note while Sergey Kuryokhin and Frank Zappa peer out from behind the curtain, grinning: "A-A-A-A-A-A-A-A-A!" and Shufutinsky clutches his head. He bolts upright in bed before dawn, in a cold sweat.'
 SP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pandeomonium", "state.json")
