@@ -8,3 +8,5 @@ COOPER=Agent Dale Cooper (Kyle MacLachlan exactly as in the Cooper reference: a 
 CARRIE=Carrie Page (Sheryl Lee exactly as in the Carrie reference: a woman of about fifty with wavy shoulder-length strawberry-blonde hair, in a tan shearling-collared coat)
 ABE=Abe (the fair-haired man in the Primer reference: about thirty, short strawberry-blond hair, white dress shirt, loosened striped tie)
 AARON=Aaron (the dark-haired man in the Primer reference: about thirty, short dark hair, white dress shirt, loosened dark tie)
+BG=Boris Grebenshchikov (exactly as in the Grebenshchikov reference, as he looked in 1986: a lean man in his early thirties, clean-shaven, fine-boned face, light-brown hair in a feathered fringe over the forehead and long at the back)
+HEATH=Tommy Heath (exactly as in the Heath reference, as he looked in 1981: a man of about thirty with a mop of tight dark-brown curls, a narrow face and a slightly crooked grin)
