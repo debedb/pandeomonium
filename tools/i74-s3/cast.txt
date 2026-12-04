@@ -1,0 +1,7 @@
+EINSTEIN=Albert Einstein (exactly as in the Einstein reference, in colour: an old man with a wild mane of white hair, bushy grey moustache, deep kind eyes; a grey knitted cardigan over an open-collared shirt)
+GOD=God (the figure from Michelangelo's Creation of Adam, as in the God reference, rendered as a real man: old but powerfully built, long flowing grey-white hair and a full grey-white beard, strong profile; a loose pale rose-pink tunic)
+HAWKING=Stephen Hawking (exactly as in the Hawking reference, in colour: a slight man with glasses and a fringe of brown hair, in a tweed jacket, sitting in his powered wheelchair, head tilted, a wide grin)
+JOSHUA=Rabbi Joshua (exactly as in the Rabbi Joshua reference: curly grey hair, full grey beard, dark blue kippah, olive-green vest over a white shirt with rolled sleeves)
+CLAPTON=Eric Clapton (exactly as in the Clapton reference: shoulder-length greying brown hair, stubbly grey beard, wire-rimmed glasses, a denim shirt)
+COHEN=Leonard Cohen (exactly as in the Cohen reference: an old man in a dark fedora and a dark suit with a tie)
+CHAM=Chamillionaire (exactly as in the Chamillionaire reference: white baseball cap, dark sunglasses, a heavy silver chain over a black jacket)
