@@ -1,14 +1,14 @@
-# #74 strip 1 (the dream): panels in parallel. Args select panels. Run 1 and 2 first: panel 1 is the bedroom reference for 6, panel 2 the stage reference for 3-5.
+# #74 strip 1 (the dream): panels in parallel. Args select panels. refs/bedroom.png and refs/stage.png are the first renders of panels 1 and 2, kept as the room references.
 set -a; . ~/.bash_profile >/dev/null 2>&1; set +a
 G=$(cd ~/g/git.debedb/pandeomonium/tools/pandeomonium && pwd)/gen212.py; P=$(cd "$(dirname "$0")" && pwd)
 mkdir -p ~/g/git.debedb/pandeomonium-renders/calendars/s1; cd ~/g/git.debedb/pandeomonium-renders/calendars/s1; R=../refs
 refs(){ case $1 in
-  1) echo $R/shuf.png;;
+  1) echo $R/bedroom.png $R/shuf.png;;
   2) echo $R/shuf.png;;
-  3) echo c2.png $R/shuf.png $R/kapuro.png $R/kondina.png;;
-  4) echo c2.png $R/shuf.png $R/kapuro.png $R/kondina.png;;
-  5) echo c2.png $R/kuryokhin.png $R/zappa.png;;
-  6) echo c1.png $R/shuf.png;;
+  3) echo $R/stage.png $R/shuf.png $R/kapuro.png $R/kapuro2.png $R/kondina.png $R/kondina2.png;;
+  4) echo $R/stage.png $R/shuf.png $R/kapuro.png $R/kapuro2.png $R/kondina.png $R/kondina2.png;;
+  5) echo $R/stage.png $R/shuf.png $R/kapuro.png $R/kondina.png $R/kuryokhin.png $R/zappa.png;;
+  6) echo $R/bedroom.png $R/shuf.png;;
 esac; }
 for i in ${@:-1 2}; do
   python3 - "$P" $i > pr-$i.txt <<'PY'
