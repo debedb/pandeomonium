@@ -10,7 +10,7 @@ W1 = W - 2 * G; H1 = round(W1 * 1024 / 1536)
 INK = (20, 20, 20)
 # (cx, cy, lines, tail, size) per panel, in panel coordinates; set after looking at the renders
 TEXT = {"c1.png": [(400, 60, ["I think you don't..."], (300, 170), 18)],
-        "c2.png": [(685, 55, ["Oh,", "ya think?"], (580, 150), 18)]}
+        "c2.png": [(680, 60, ["Gee,", "ya think..."], (560, 205), 18)]}
 
 
 def fit(src, w, h):

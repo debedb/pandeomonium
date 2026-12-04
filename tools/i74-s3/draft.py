@@ -4,9 +4,9 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."
 import urllib.parse, urllib.request, subprocess
 
 SITE, HOME, PREV = 258340798, "https://pandeomonium.debedb.com", 545
-TITLE = "Untitled"
+TITLE = "I'd rather slam my fingers in a door (again and again and again and again and again)"
 FILE = os.path.expanduser("~/g/git.debedb/pandeomonium-renders/calendars/s3/s74-3.png")
-ALT = 'Three panels by candlelight. At the corner of a table Albert Einstein raises a finger at God, an old man with a long grey beard in a rose tunic: "I think you don\'t..." God grins and shakes his closed fist by his ear: "Oh, ya think?" The view pulls back to a round table of miniatures and dice, a game of Dungeons and Dragons: Rabbi Joshua runs it from behind a screen painted with a gazebo, an arrow stuck in it; around the table sit Chamillionaire, Leonard Cohen, Einstein, God with his hand still open, Stephen Hawking, grinning, and Eric Clapton. A twenty-sided die spins in the middle of the table.'
+ALT = 'Three panels by candlelight. At the corner of a table Albert Einstein raises a finger at God, an old man with a long grey beard in a rose tunic: "I think you don\'t..." God grins and shakes his closed fist by his ear: "Gee, ya think..." The view pulls back to a round table of miniatures and dice, a game of Dungeons and Dragons: Rabbi Joshua runs it from behind a screen painted with a gazebo, an arrow stuck in it; around the table sit Chamillionaire, Leonard Cohen, Einstein, God with his hand still open, Stephen Hawking, grinning, and Eric Clapton. A twenty-sided die spins in the middle of the table.'
 SP = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "pandeomonium", "state.json")
 TOK = os.environ.get("WPCOM_TOKEN") or subprocess.run(["security", "find-generic-password", "-s", "wpcom_token", "-w"],
                                                       capture_output=True, text=True, check=True).stdout.strip()

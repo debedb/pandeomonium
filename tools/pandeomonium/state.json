@@ -959,15 +959,26 @@
   },
   "i74-s3": {
    "media": {
-    "id": 551,
-    "url": "https://pandeomonium.wordpress.com/wp-content/uploads/2026/12/s74-3.png"
+    "id": 553,
+    "url": "https://pandeomonium.wordpress.com/wp-content/uploads/2026/12/s74-3-1.png"
    },
    "file": "/Users/gregory/g/git.debedb/pandeomonium-renders/calendars/s3/s74-3.png",
-   "mtime": 1796417560.6165287,
-   "old": null,
+   "mtime": 1796418584.6626966,
    "id": 552,
    "done": true,
    "url": "http://pandeomonium.debedb.com/?p=552"
+  },
+  "i74-s2": {
+   "media": {
+    "id": 555,
+    "url": "https://pandeomonium.wordpress.com/wp-content/uploads/2026/12/s74-2.png"
+   },
+   "file": "/Users/gregory/g/git.debedb/pandeomonium-renders/calendars/s2/s74-2.png",
+   "mtime": 1796423311.5090747,
+   "old": null,
+   "id": 556,
+   "done": true,
+   "url": "http://pandeomonium.debedb.com/?p=556"
   }
  },
  "blog_guest": 1331
