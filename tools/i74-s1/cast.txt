@@ -1,0 +1,5 @@
+SHUF=Mikhail Shufutinsky (exactly as in the Shufutinsky reference: heavyset man in his seventies, shaved bald head, full grey beard and moustache)
+KAPURO=Marina Kapuro (exactly as in the Kapuro reference: long dark wavy hair past her shoulders, dark stage jacket with gold embroidery)
+KONDINA=Olga Kondina (exactly as in the Kondina reference: short auburn hair swept to the side, round kind face, a black concert gown)
+KUR=Sergey Kuryokhin (exactly as in the Kuryokhin reference, in colour: lean face, dark tousled hair falling over his forehead, stubble, a denim jacket)
+ZAPPA=Frank Zappa (exactly as in the Zappa reference, in colour: long dark curly hair, thick dark moustache and a square soul patch under the lower lip)
