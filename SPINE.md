@@ -39,6 +39,7 @@ WP links: `https://pandeomonium.debedb.com/?p=<WP>`.
 | **Proof of Delivery** (Tom's: George, Kramer and the author, "Worlds are colliding!"; Orange rehearses the commode story for Holdaway; Sloan's "WHERE THE HELL IS MALONE?"; the Javits postal convention; the Grand Central men's room: Cliff, Newman, Pechkin, Malone in #32, Шарик; the stamped tag; Oedipa Maas on the concourse) | Proof of Delivery (529), Документы (536) | #70 |
 | **The Crying of Lot 48** (Passerine's auction: Lopakhin outbids Deriganov for the cherry orchard while Oedipa waits for lot 49, a muted post horn pencilled in her catalogue; lot 49 is never cried) | The Crying of Lot 48 (525) | #70 |
 | **Calendars** (Shufutinsky's dream: «Третье сентября» hijacked by Kapuro and Kondina in Sparrow Oratorium soprano, Kuryokhin and Zappa at the curtain; the wakers: Shufutinsky, Shcherbakov, Brodsky, Phil Connors and the groundhog, Grebenshchikov and Tommy Heath on the phone, Cooper and Carrie with Abe and Aaron's storage unit, the Black Square, God on the eighth day; then God, Einstein and the d20 at the Rick's table, Rabbi Joshua running the game, Hawking; *Previously on* Everybody comes to Rick's (170)) | Опять куда-то конница летит (545), Как молоды мы были (556), I'd rather slam my fingers in a door (again and again and again and again and again) (552) | #74 |
+| **Wrong Bridge** (the Brooklyn Bridge walkway: McClane shouts "Jesus!" from the tower stairs; Jesus and Zeus both turn round) | Hey, Zeus (565) | #77 |
 
 ## Next
 
