@@ -1,16 +1,16 @@
-"""#77 strip 2 (the observation lounge): the wide shot at full width with Picard's line, three square close-ups, then the two-shot and Judge Judy with the gavel. The four panels between are silent. caption() is unused now that the caption became the title."""
+"""#77 strip 2 (the observation lounge): the wide shot at full width with Picard's line, four square close-ups, then two wide panels: Judge Judy weighing it under the stares, and her ruling. The five panels between the lines are silent. caption() is unused now that the caption became the title."""
 import os, re
 from PIL import Image, ImageDraw, ImageFont
 os.chdir(os.path.expanduser("~/g/git.debedb/pandeomonium-renders/bridge/s2"))
 F = "/System/Library/Fonts/Supplemental/Georgia{}.ttf"
 G, W = 6, 1536
 W1 = W - 2 * G; H1 = round(W1 * 1024 / 1536)
-W3 = (W - 4 * G) // 3
-H = (W - 3 * G) * 2 // 5; WA, WB = W - 3 * G - H, H          # last row height; wide (3:2) and square widths
+W4 = (W - 5 * G) // 4
+W2 = (W - 3 * G) // 2; H2 = round(W2 * 1024 / 1536)
 INK, CREAM = (20, 20, 20), (250, 246, 236)
 # (cx, cy, lines, tail, size) in panel coordinates; set after looking at the renders
 TEXT = {"c1.png": [(835, 492, ["Gentlemen—and entities—", "we will conduct this inquiry", "with Starfleet decorum."], (716, 566), 21)],
-        "c6.png": [(212, 132, ["Everything is denied,", "this is too ridiculous.", "Bailiff, get everyone the hell", "out of our jurisdiction."], (392, 222), 21)]}
+        "c7.png": [(180, 112, ["Everything is denied,", "this is too ridiculous.", "Bailiff, get everyone the hell", "out of our jurisdiction."], (328, 186), 18)]}
 CAPTION = {}
 
 
@@ -49,9 +49,9 @@ def fit(src, w, h):
     return im.crop((l, t, l + w, t + h))
 
 
-page = Image.new("RGB", (W, H1 + W3 + H + 4 * G), "white"); d = ImageDraw.Draw(page)
-cells = [("c1.png", G, G, W1, H1)] + [(f"c{i + 2}.png", G + i * (W3 + G), 2 * G + H1, W3, W3) for i in range(3)] + \
-        [("c5.png", G, 3 * G + H1 + W3, WB, H), ("c6.png", 2 * G + WB, 3 * G + H1 + W3, WA, H)]
+page = Image.new("RGB", (W, H1 + W4 + H2 + 4 * G), "white"); d = ImageDraw.Draw(page)
+cells = [("c1.png", G, G, W1, H1)] + [(f"c{i + 2}.png", G + i * (W4 + G), 2 * G + H1, W4, W4) for i in range(4)] + \
+        [(f"c{i + 6}.png", G + i * (W2 + G), 3 * G + H1 + W4, W2, H2) for i in range(2)]
 for src, x, y, w, h in cells:
     im = fit(src, w, h)
     for a in TEXT.get(src, []):
