@@ -1001,6 +1001,17 @@
    "id": 572,
    "done": true,
    "url": "http://pandeomonium.debedb.com/2026/12/05/wrong-bridge/"
+  },
+  "i77-s2": {
+   "media": {
+    "id": 579,
+    "url": "https://pandeomonium.wordpress.com/wp-content/uploads/2026/12/s77-2-2.png"
+   },
+   "file": "/Users/gregory/g/git.debedb/pandeomonium-renders/bridge/s2/s77-2.png",
+   "mtime": 1796531625.6889896,
+   "id": 576,
+   "done": true,
+   "url": "http://pandeomonium.debedb.com/2026/12/05/pitch-yaw-eye-roll/"
   }
  },
  "blog_guest": 1331
