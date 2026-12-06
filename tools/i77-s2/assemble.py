@@ -1,4 +1,4 @@
-"""#77 strip 2 (the observation lounge): the wide shot at full width with the caption and Picard's line, three square close-ups, then the two-shot and the eye-roll. The other five panels are silent."""
+"""#77 strip 2 (the observation lounge): the wide shot at full width with Picard's line, three square close-ups, then the two-shot and Judge Judy with the gavel. The four panels between are silent. caption() is unused now that the caption became the title."""
 import os, re
 from PIL import Image, ImageDraw, ImageFont
 os.chdir(os.path.expanduser("~/g/git.debedb/pandeomonium-renders/bridge/s2"))
@@ -9,8 +9,9 @@ W3 = (W - 4 * G) // 3
 H = (W - 3 * G) * 2 // 5; WA, WB = W - 3 * G - H, H          # last row height; wide (3:2) and square widths
 INK, CREAM = (20, 20, 20), (250, 246, 236)
 # (cx, cy, lines, tail, size) in panel coordinates; set after looking at the renders
-TEXT = {"c1.png": [(430, 96, ["Gentlemen—and entities—", "we will conduct this inquiry", "with Starfleet decorum."], (196, 268), 21)]}
-CAPTION = {"c1.png": (18, 18, "Pitch. Yaw. Eye roll.", 22)}
+TEXT = {"c1.png": [(835, 492, ["Gentlemen—and entities—", "we will conduct this inquiry", "with Starfleet decorum."], (716, 566), 21)],
+        "c6.png": [(212, 132, ["Everything is denied,", "this is too ridiculous.", "Bailiff, get everyone the hell", "out of our jurisdiction."], (392, 222), 21)]}
+CAPTION = {}
 
 
 def caption(img, x, y, text, size):

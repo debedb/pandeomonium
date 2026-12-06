@@ -1,4 +1,4 @@
-# #77 strip 2 (the observation lounge): args select panels. Run 2 3 4 5 6 first; panel 1 takes its nine likenesses from a sheet of those close-ups.
+# #77 strip 2 (the observation lounge): args select panels. Run 2 3 4 5 6 first, then sheet.py; panel 1 takes its nine likenesses from that sheet of the close-ups.
 set -a; . ~/.bash_profile >/dev/null 2>&1; set +a
 G=$(cd ~/g/git.debedb/pandeomonium/tools/pandeomonium && pwd)/gen212.py; P=$(cd "$(dirname "$0")" && pwd)
 mkdir -p ~/g/git.debedb/pandeomonium-renders/bridge/s2; cd ~/g/git.debedb/pandeomonium-renders/bridge/s2; R=../refs; S1=../s1
@@ -6,10 +6,10 @@ L="$R/lounge.png $R/lounge2.png"
 refs(){ case $1 in
   1) echo $R/lounge-s.png $R/cast-s2.png;;   # cast-s2.png: one sheet tiled from the Wrong Bridge wide shot and this strip's close-ups; one sheet keeps the request small
   2) echo $R/lounge2.png $S1/c4.png;;
-  3) echo $R/lounge2.png $R/martok.png $R/martok2.png;;
+  3) echo $R/lounge2.png $R/gowron.png $R/gowron2.png;;
   4) echo $R/lecter.png $R/hopkins.png;;
   5) echo $R/lounge2.png $R/kosh.png $R/shadow.png;;
-  6) echo $R/lounge2.png $R/judy.png $R/judy2.png;;
+  6) echo c6-v1.png $R/judy.png $R/judy2.png;;   # c6-v1.png: the first, silent eye-roll render, kept as the likeness for the redo
 esac; }
 size(){ case $1 in 1|6) echo 1536x1024;; *) echo 1024x1024;; esac; }
 for i in ${@:-2 3 4 5 6}; do
