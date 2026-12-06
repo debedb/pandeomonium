@@ -4,7 +4,7 @@ G=$(cd ~/g/git.debedb/pandeomonium/tools/pandeomonium && pwd)/gen212.py; P=$(cd 
 mkdir -p ~/g/git.debedb/pandeomonium-renders/bridge/s2; cd ~/g/git.debedb/pandeomonium-renders/bridge/s2; R=../refs; S1=../s1
 L="$R/lounge.png $R/lounge2.png"
 refs(){ case $1 in
-  1) echo $R/lounge-s.png $R/cast-s2.png;;   # cast-s2.png: one sheet tiled from the Wrong Bridge wide shot and this strip's close-ups; many separate refs time the API out
+  1) echo $R/lounge-s.png $R/cast-s2.png;;   # cast-s2.png: one sheet tiled from the Wrong Bridge wide shot and this strip's close-ups; one sheet keeps the request small
   2) echo $R/lounge2.png $S1/c4.png;;
   3) echo $R/lounge2.png $R/martok.png $R/martok2.png;;
   4) echo $R/lecter.png $R/hopkins.png;;
