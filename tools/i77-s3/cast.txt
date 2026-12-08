@@ -1,0 +1,5 @@
+GOD=God (exactly as in the God reference, rendered as a real man: old but powerfully built, long flowing grey-white hair and a full grey-white beard, strong profile; a loose pale rose-pink tunic)
+AUTHOR=the author (a crude black-ink stick figure exactly as in the author reference: a plain circle for a head with two dot eyes, single-line body, arms and legs, holding a pencil; flat 2D lines drawn on the image, the only thing in the panel drawn that way)
+DUCK=a yellow rubber duck (an ordinary bath-toy rubber duck, orange beak, black painted eyes)
+OCKHAM=William of Ockham (exactly as the friar in the Ockham references: a lean balding friar with a tonsure ring of dark hair, clean-shaven but for thick white shaving lather on his cheek and jaw, mid-shave, a coarse brown hooded habit with a rope belt, a folded straight razor in one hand)
+WALL=Larry Wall (exactly as in the Wall reference: long brown hair, wire-rimmed glasses, a moustache, a swirly multicoloured patterned shirt)
