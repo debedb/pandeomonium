@@ -11,7 +11,7 @@ INK, CREAM = (20, 20, 20), (250, 246, 236)
 SPEECH = {"c1.png": [(420, 120, ["We hacked most of it", "together with Perl."], (600, 225), 44)],
           "c2.png": [(330, 80, ["Something is wrong here."], (520, 210), 40),
                      (235, 230, ["Do you want any", "help debugging?"], (175, 330), 38)],
-          "c5.png": [(470, 70, ["YAGNI"], (330, 150), 52)]}
+          "c5.png": [(1240, 90, ["YAGNI"], (1290, 235), 52)]}
 # (cx, cy, rx, ry, text, size, trails: list of (start, end))
 THOUGHT = {"c3.png": (560, 130, 140, 75, "WTF?", 56, [((450, 185), (205, 355)), ((600, 200), (640, 305)), ((680, 185), (770, 740))])}
 

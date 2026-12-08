@@ -7,7 +7,7 @@ refs(){ case $1 in
   2) echo c1.png $R/god.png $R/author.png;;
   3) echo c2.png $R/author.png;;
   4) echo c3.png $R/wall.png;;
-  5) echo c4.png c3.png $R/ockham.png $R/ockham2.png;;   # c4.png: the screen and the deerstalker
+  5) echo c4.png c3.png $R/author.png $R/ockham.png $R/ockham2.png;;   # c4.png: the screen, the duck and the deerstalker
 esac; }
 size(){ case $1 in 4|5) echo 1536x1024;; *) echo 1024x1024;; esac; }
 for i in ${@:-1}; do
