@@ -1,0 +1,6 @@
+PHIL=Phil Connors (Bill Murray exactly as in the Phil reference: a man in his early forties with thinning, tousled dark-brown hair and a tired, pockmarked, deadpan face)
+RITA=Rita (Andie MacDowell exactly as in the Rita references, as she looked in 1993: a woman of about thirty-five with a big mane of long, dark, curly hair, dark eyes, strong brows, a wide smile)
+GROUNDHOG=the groundhog (exactly the animal in the groundhog reference, drawn photorealistically: plump and round, ginger-brown fur with a darker grizzled brown back, a lighter cream muzzle and chin, small round ears, shiny black eyes, long white whiskers)
+PLATO=Plato (a living man with exactly the face of the marble bust in the Plato reference: about sixty, broad high forehead, receding hair, full curly beard, heavy brows; in a plain undyed wool himation)
+OLDER=the older soldier (exactly the dark-haired man on the right in the soldiers references: about forty, heavy-set, broad face, dark hair and stubble, thick dark brows; Russian camouflage cap and camouflage winter jacket with a dark fur collar and a Russian flag patch on the sleeve)
+YOUNGER=the younger soldier (exactly the lean young man on the left in the soldiers references: about twenty, pale narrow face, head shaved under a camouflage cap, the same camouflage winter jacket with a dark fur collar)
