@@ -5,3 +5,6 @@ NILES=Niles Crane (exactly as the slim man in the grey suit in the group referen
 SHORTZ=Will Shortz (the man in the Shortz references, his face exactly as in the photo: a slim man in his early seventies with short grey hair, a grey moustache and dark-rimmed glasses, a tweed jacket over a brown waistcoat, white shirt and burgundy tie)
 GILLIAM=Terry Gilliam (exactly as in his reference: the same face, hair and glasses)
 OWL=the eagle-owl (exactly as in the owl reference: large Eurasian eagle-owl with ear tufts and orange eyes)
+PEREC=Georges Perec (exactly the bearded man in the Perec reference: a man in his early forties with a big mane of curly dark hair, a full dark beard, heavy brows, white shirt and black bow tie under a dark tweed jacket)
+CAT=the cat (exactly the Siamese cat in the cat reference)
+HACKERS=three young MIT students (generic: late teens to early twenties, hoodies and T-shirts, one with a heavy gold class ring)

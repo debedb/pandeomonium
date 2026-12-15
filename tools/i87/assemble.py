@@ -1,15 +1,15 @@
-"""#87 (How can the network intersect?): four panels in two rows of two, no balloons."""
-import os, sys
-sys.path.insert(0, os.path.expanduser("~/g/git.debedb/pandeomonium/tools/pandeomonium"))
+"""#87 (How can the network intersect?): row 1 wide (the slope), row 2 the three grids, row 3 their makers under them, row 4 wide (Gilliam's card). No balloons."""
+import os
 from PIL import Image, ImageDraw
-from balloon212 import balloon
 os.chdir(os.path.expanduser("~/g/git.debedb/pandeomonium-renders/network"))
 G, W = 6, 1536
-W2 = (W - 3 * G) // 2; H = round(W2 * 1024 / 1536)
 INK = (20, 20, 20)
-ORDER = ["c1.png", "c2.png", "c3.png", "c4.png"]
-# (cx, cy, lines, tail, size) per panel, in panel coordinates; set after looking at the renders
-TEXT = {}
+WIDE_H, TALL_H = 700, 720
+W3 = (W - 4 * G) // 3
+ROWS = [(WIDE_H, [("c1.png", 0.45)]),
+        (TALL_H, [("c2a.png", 0.5), ("c2b.png", 0.5), ("c2c.png", 0.5)]),
+        (TALL_H, [("c3a.png", 0.4), ("c3b.png", 0.4), ("c3c.png", 0.4)]),
+        (WIDE_H, [("c4o.png", 0.08)])]
 
 
 def fit(src, w, h, ty=0.5):
@@ -19,11 +19,12 @@ def fit(src, w, h, ty=0.5):
     return im.crop((l, t, l + w, t + h))
 
 
-page = Image.new("RGB", (W, 2 * H + 3 * G), "white"); d = ImageDraw.Draw(page)
-for i, src in enumerate(ORDER):
-    x = G + (i % 2) * (W2 + G); y = G + (i // 2) * (H + G)
-    im = fit(src, W2, H)
-    for cx, cy, lines, tail, size in TEXT.get(src, []):
-        balloon(im, cx, cy, lines, tail, size=size)
-    page.paste(im, (x, y)); d.rectangle((x, y, x + W2 - 1, y + H - 1), outline=INK, width=2)
+page = Image.new("RGB", (W, sum(h for h, _ in ROWS) + (len(ROWS) + 1) * G), "white"); d = ImageDraw.Draw(page)
+y = G
+for h, cells in ROWS:
+    w = W - 2 * G if len(cells) == 1 else W3
+    for i, (src, ty) in enumerate(cells):
+        x = G + i * (w + G)
+        page.paste(fit(src, w, h, ty), (x, y)); d.rectangle((x, y, x + w - 1, y + h - 1), outline=INK, width=2)
+    y += h + G
 page.save("s87.png"); print(page.size)
