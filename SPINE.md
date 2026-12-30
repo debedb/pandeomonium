@@ -45,7 +45,7 @@ WP links: `https://pandeomonium.debedb.com/?p=<WP>`.
 
 - The Enterprise: the holodeck is left running at the end of Layer 2 or Layer 3? (426); Moriarty, the author's break and Reichenbach (#9 threads 8-9) come later. Spot has taken the floor for the cats.
 - The cats (#9, thread 3): Another dimension (410) ends on "The cat's eaten it!", which hands them the floor. Perls before swine? (418) left them alone, so the floor is still theirs.
-- Schrödinger and Jesus, picking up from Six More Weeks... (58), later and still being worked out: the dual nature of light and the dual nature of Jesus. Is light a particle or a wave? Is Jesus man or God? The one thing we can agree on is the duality of Jesus, because on Sundays he has mass.
+- Schrödinger and Jesus, picking up from Six More Weeks... (58), later and still being worked out: the dual nature of light and the dual nature of Jesus. Is light a particle or a wave? Is Jesus man or God? The one thing we can agree on is the duality of Jesus, because on Sundays he has mass. Colin Mochrie or Drew Carey, in full improv mode, answers the "or": "Don't say 'but', say 'yes, and'."
 
 ## Open threads from #9
 
