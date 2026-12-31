@@ -23,6 +23,6 @@ live = call(f"/posts/{PREV}?context=edit")["content"]
 if f"?p={st['id']}" not in live:
     anchor = f'<a href="{HOME}/?p={PREVPREV}">'
     i = live.index(anchor); j = live.index("</a></p>", i) + len("</a>")
-    new = live[:j] + f' · <a href="{HOME}/?p={st["id"]}">{html.escape(post["title"])} →</a>' + live[j:]
+    new = live[:j] + f' · <a href="{HOME}/?p={st["id"]}">{html.escape(html.unescape(post["title"]))} →</a>' + live[j:]
     assert call(f"/posts/{PREV}", {"content": new})["status"] == "publish"
     print("next link added to", PREV)
