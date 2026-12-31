@@ -1,0 +1,4 @@
+Keep the first reference image exactly as it is, the same camera angle, people, faces, costumes, poses, lamp, gloved hand and brass drive, groundhog and shadows, with only these two additions, taken from the second reference image:
+1. The glass tube in the left rack has a white vertical label reading exactly "HYDE", and the glass tube in the right rack has a white vertical label reading exactly "JEKYLL".
+2. Geordi holds up a brown clipboard in front of his chest, above the machine, its cover facing us with a round stamp reading exactly "The Double Helix".
+The face of the man in the top hat stays completely hidden in shadow. The machine's casing has no lettering.
