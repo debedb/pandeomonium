@@ -11,6 +11,9 @@ refs(){ case $1 in
   3b) echo c3.png c1b.png;;
   8b) echo c8.png c6.png c1c.png;;
   8c) echo c8b.png c8.png $R/dinozzo.png;;
+  2b|3c) echo c1c.png $D $L $GE;;
+  5b) echo c1c.png $D $L $GE $H;;
+  5c) echo c5b.png;;
   2|3) echo lab.png $D $L $GE;;
   4) echo lab.png $D $H;;
   5) echo lab.png $D $L $GE $H;;
@@ -25,6 +28,9 @@ names(){ case $1 in
   3b) echo "the picture to keep; the gloved hand and brass drive";;
   8b) echo "the picture to keep; the woman with the cup; the brass drive and gloved hand";;
   8c) echo "the picture to keep; the man in the blue suit; his face";;
+  2b|3c) echo "the lab; Data; Lore; Geordi";;
+  5b) echo "the lab; Data; Lore; Geordi; Elizabeth Holmes";;
+  5c) echo "the picture to keep";;
   2|3) echo "the lab; Data; Lore; Geordi";;
   4) echo "the lab; Data; Elizabeth Holmes";;
   5) echo "the lab; Data; Lore; Geordi; Elizabeth Holmes";;
